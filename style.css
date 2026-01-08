@@ -173,5 +173,34 @@ img {
   display: flex;
   align-items: center;
   justify-content: center;
-  margin:0 auto;
+  margin: 0 auto;
+}
+
+/* second brain */
+
+.brain {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brain-secound {
+  display: flex;
+  flex-direction: column;
+}
+
+.brain-secound .p-1 {
+  color: #469165;
+  text-transform: uppercase;
+}
+
+.brain-secound .p-2 {
+  font-size: 14px;
+  color: gray;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 5px;
 }
